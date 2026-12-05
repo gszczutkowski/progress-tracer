@@ -1,0 +1,26 @@
+{
+  "name": "@gszczutkowski/progress-tracker",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Progress Tracker core for persistent project state",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gszczutkowski/progress-tracer.git"
+  },
+  "publishConfig": { "registry": "https://npm.pkg.github.com" },
+  "files": ["dist"],
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" }
+  },
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepack": "npm run build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"test/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
